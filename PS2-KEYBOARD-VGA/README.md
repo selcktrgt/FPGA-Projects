@@ -1,1 +1,1 @@
-
+By assigning the three primary colors (red, blue, and green) to specific keys on the keyboard and transmitting this data to a monitor via VGA, the color of a 320x240-pixel component displayed on the screen can be manipulated. The color values ​​are shown on a seven-segment display.
